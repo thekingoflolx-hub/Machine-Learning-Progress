@@ -18,3 +18,4 @@ print(otherarray) #prints 1,2,3,4,5, correct! got everything right
 plt.plot(otherarray)
 plt.show()
 print("Test")
+print("rah")
