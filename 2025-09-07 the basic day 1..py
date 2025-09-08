@@ -17,3 +17,4 @@ print(otherarray) #prints 1,2,3,4,5, correct! got everything right
 # also decided to use plt before i got to shool 8:01 am current
 plt.plot(otherarray)
 plt.show()
+print("Test")
