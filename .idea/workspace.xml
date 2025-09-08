@@ -39,7 +39,7 @@
     "Python.2025-09-07 the basic day 1..executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/Users/theki/PycharmProjects/Machine Learning",
     "node.js.detected.package.eslint": "true",
@@ -68,7 +68,7 @@
       <option name="presentableId" value="Default" />
       <updated>1757324919524</updated>
       <workItem from="1757324920588" duration="3156000" />
-      <workItem from="1757360458713" duration="1073000" />
+      <workItem from="1757360458713" duration="1958000" />
     </task>
     <task id="LOCAL-00001" summary="test">
       <option name="closed" value="true" />
@@ -126,7 +126,15 @@
       <option name="project" value="LOCAL" />
       <updated>1757361546869</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="just a testing">
+      <option name="closed" value="true" />
+      <created>1757361734745</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1757361734746</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
